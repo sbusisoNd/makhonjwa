@@ -325,7 +325,6 @@ nav a.active, nav a:hover { color: var(--navy); text-decoration: underline; text
 .logo img { width: calc(490 * var(--u)); height: auto; }
 .footer-logo { display: block; align-self: center; width: 100% !important; max-width: 100%; height: auto !important; object-fit: contain !important; margin: 0 0 14px; padding: 10px 12px; border-radius: 12px; background: #fff; }
 .footer > .footer-logo { grid-column: 1 / -1; justify-self: center; }
-@media (max-width: 899px) { .footer .footer-logo { width: 92% !important; justify-self: center; } }
 @media (max-width: 899px) {
   .logo img { width: min(188px, 52vw); }
   .hero { background: var(--navy); }
