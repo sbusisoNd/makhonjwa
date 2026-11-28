@@ -1,5 +1,3 @@
-// All website wording lives here. Edit, then run: npm run build
-// Q&A pairs are [question, answer].
 export const common = {
   notIncluded: [
     'Materials are quoted separately unless the package says "Supply & Install"',
@@ -253,18 +251,14 @@ export const services = [
   },
 ];
 
-// Company details from the Scope of Work (24 November 2026).
 export const company = {
   name: 'Makhonjwa Services (Pty) Ltd', reg: '2020/197181/07', email: 'makhonjwaser@gmail.com',
   area: 'Barberton, Mpumalanga. Serving Barberton, Mbombela/Nelspruit and surrounding Lowveld communities.',
   bank: [['Bank', 'First National Bank (FNB) - Gold Business Account'], ['Account holder', 'Makhonjwa Services (Pty) Ltd'], ['Account number', '63177743333'], ['Branch code', '250438 (Nelspruit Plaza)']],
 };
-// Paste full profile links here; each one then appears in the footer and Contact page.
 export const social = { TikTok: '', Facebook: '', Instagram: '' };
-// Your website address once you have it, e.g. 'https://www.example.co.za' (used for link previews).
 export const siteUrl = '';
 
-// Add price: 'R ...' to a package when you have it.
 const pack = (name, category, service, items, extra = {}) => ({ name, category, service, items, ...extra });
 const ac = (btu) => pack(`${btu} BTU Aircon Supply & Install Package`, 'Air Conditioning', 'Aircon/HVAC', [`${btu} BTU split unit`, 'Standard back-to-back installation'], { addons: ['Extra copper piping (per metre)', 'Heavy-duty wall brackets', 'Surge protector plug'] });
 const pumps = ['0.37kW booster pump', '0.75kW booster pump'];
